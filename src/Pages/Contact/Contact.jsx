@@ -19,7 +19,7 @@ const Contact = () => {
   return (
     <div className="contact_section common_padding bg-[#E2E4EB] py-5 ">
       {/*  heading  */}
-      <div className="contact_heading bg-white shadow-md border border-gray-100 rounded-lg p-[30px] mb-4 ">
+      <div className=" section_heading ">
         <p className="text-[14px] capitalize font-light ">
           home / shop / <span className="font-semibold ">contact</span>{" "}
         </p>

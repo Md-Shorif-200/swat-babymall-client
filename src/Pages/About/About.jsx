@@ -121,8 +121,8 @@ const leaderhipData = [
 const About = () => {
   return (
     <div className=" bg-[#E2E4EB] common_padding py-5">
-      <div className="contact_heading bg-white shadow-md border border-gray-100 rounded-lg p-[30px] mb-10  ">
-        <p className="text-[12px] lg:text-[14px] capitalize font-light ">
+      <div className=" bg-white shadow-md border border-gray-100 rounded-lg p-[30px] mb-10  ">
+        <p className="heading_text">
           home / page / <span className="font-semibold ">about</span>
         </p>
       </div>

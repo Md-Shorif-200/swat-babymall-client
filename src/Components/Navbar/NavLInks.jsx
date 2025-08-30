@@ -6,7 +6,7 @@ const navlinks = (
     {/* Home */}
     <li className="text-[14px] capitalize text-black my-3 lg:my-0 lg:text-white font-normal hover:text-teal-600 transition-colors">
       <Link to="/" className="flex gap-x-2 items-center">
-        Home 
+        Home
       </Link>
     </li>
 
@@ -30,6 +30,18 @@ const navlinks = (
             Contact
           </Link>
         </li>
+
+             <li>
+          <Link
+            to="/profile"
+            className="block px-4 py-2 text-gray-700 hover:bg-teal-600 hover:text-white transition"
+          >
+            Profile
+          </Link>
+        </li>
+
+
+
       </ul>
     </li>
 
@@ -45,12 +57,10 @@ const navlinks = (
             Checkout
           </Link>
         </li>
-      
       </ul>
     </li>
   </>
 );
-
 
 const NavLinks = () => {
   return (

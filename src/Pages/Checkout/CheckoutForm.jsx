@@ -18,8 +18,8 @@ const CheckoutForm = () => {
   return (
     <div className="checkout_form_section bg-[#E2E4EB] common_padding py-5">
       {/*  heading  */}
-      <div className="contact_heading bg-white shadow-md border border-gray-100 rounded-lg p-[30px] mb-4 ">
-        <p className="text-[12px] lg:text-[14px] capitalize font-light ">
+      <div className=" section_heading ">
+        <p className="heading_text">
           home / page / <span className="font-semibold ">checkout</span>
         </p>
       </div>

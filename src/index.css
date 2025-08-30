@@ -74,8 +74,13 @@
 /* padding */
 .common_padding {
   @apply px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20;
+}
 
-
+.section_heading {
+  @apply bg-white shadow-md border border-gray-100 rounded-lg p-[30px] mb-4;
+}
+.heading_text {
+  @apply text-[12px] lg:text-[14px] capitalize font-light 
 }
 /*! common color section ends */
 
@@ -85,16 +90,16 @@
 }
 
 .form_input {
-  @apply w-full text-[13px] rounded-lg border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#01A49E] mt-[8px] mb-2 ;
+  @apply w-full text-[13px] rounded-lg border px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[#01A49E] mt-[8px] mb-2;
 
-    border: 1px solid rgba(204, 204, 204, 1);
+  border: 1px solid rgba(204, 204, 204, 1);
   border-radius: 6px;
 
   background: rgba(255, 255, 255, 1);
 }
 
 .input_error {
-  @apply text-[12px] text-red-600  font-light
+  @apply text-[12px] text-red-600  font-light;
 }
 /* ! responsive mode  */
 
